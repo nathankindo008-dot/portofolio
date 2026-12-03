@@ -1,0 +1,23 @@
+# Dependances / Dependencies
+node_modules/
+
+# Build
+dist/
+.cache/
+
+# Secrets
+.env
+.env.local
+
+# Editeurs / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Systeme / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires Office / Office lock files
+~$*
